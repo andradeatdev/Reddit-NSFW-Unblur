@@ -238,7 +238,7 @@ class Unblur {
         for (const comment of comments) {
             comment.dataset.founded = "";
 
-            const username = comment.closest("a[href]")?.innerText;
+            const username = comment.closest("a[href]")?.textContent;
             if (!username) continue;
 
             const { icon_img } = await this.#cache.getUser(username);
