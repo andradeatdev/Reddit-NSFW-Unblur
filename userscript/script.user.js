@@ -14,7 +14,6 @@
 //
 // @grant           GM_setValue
 // @grant           GM_getValue
-// @grant           GM_addStyle
 //
 // @copyright       2024-2026 hdyzen (andradeatdev) — https://github.com/andradeatdev/Reddit-NSFW-Unblur
 // @license         GPL-3.0
@@ -284,7 +283,6 @@ const popup = {
             if (self.getAttribute("user-logged-in") === "true") actions = self.querySelector(":scope :is(reddit-header-action-items, reddit-header-small) nav > :last-child > .flex");
             else if (self.getAttribute("microapp-pool") === "logged-out") actions = self.querySelector(":scope :is(reddit-header-action-items, reddit-header-small) nav > :last-child");
 
-            console.log("self", self, actions);
             if (actions) actions.prepend(host);
 
             return result;
@@ -349,11 +347,6 @@ const unblur = {
 
         popup.mount();
         this.blockers();
-
-        console.log("config:");
-        console.log("[global]:", config.global);
-        console.log("[nsfw]:", config.nsfw);
-        console.log("[spoiler]:", config.spoiler);
 
         if (!config.global) return;
 
