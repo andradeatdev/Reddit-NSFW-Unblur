@@ -4,8 +4,6 @@
   "description": "Show NSFW images in Reddit (Shreddit, sh.reddit.com)",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@eslint/json": "^2.1.0",
-    "@eslint/markdown": "^8.0.3",
     "@stylistic/eslint-plugin": "^5.10.0",
     "@types/chrome": "^0.2.9",
     "@types/firefox-webext-browser": "^143.0.0",
