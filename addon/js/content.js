@@ -265,16 +265,21 @@ class Unblur {
 
     #addStyles() {
         const stl = `
-            body { 
-                pointer-events: revert !important; overflow: revert !important; 
+            body {
+                overflow: revert !important;
+                pointer-events: revert !important;
             }
+            
             #blocking-modal, 
             #nsfw-qr-dialog, 
             #configured-xpromo-blocking_xpromo_nsfw_blocking, 
             body > [style*='backdrop-filter'], 
             #configured-xpromo-blocking_xpromo_nsfw_blocking_desktop, 
-            #configured-xpromo-blocking_xpromo_nsfw_blocking_desktop_cms { 
-                display: none !important; 
+            #configured-xpromo-blocking_xpromo_nsfw_blocking_desktop_cms,
+            #configured-xpromo-mweb3x_feeds_blocking_xpromo_lo_page_fade,
+            .configured-xpromo.configured-xpromo-bottom-sheet,
+            .configured-xpromo {
+                display: none !important;
             }
         `;
         this.#style = document.createElement("style");
