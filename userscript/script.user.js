@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name            Reddit NSFW Unblur
 // @namespace       https://greasyfork.org/users/821661
-// @version         6.0.0
+// @version         6.0.1
 // @description     Unblur nsfw in Shreddit
 // @author          hdyzen
 //
@@ -86,6 +86,11 @@ const popup = {
             font-family: system-ui, sans-serif;
             font-size: 28px;
             transition: 0.3s ease;
+
+            position-try-fallbacks:
+                flip-block,
+                flip-inline,
+                flip-block flip-inline;
 
             &:has(input#toggle:not(:checked)) {
                 color: #bdafa5;
