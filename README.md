@@ -1,10 +1,10 @@
 <div align="center">
     <center>
         <a align="center" width="100%">
-            <img width="100px" src="https://raw.githubusercontent.com/zenstorage/Reddit-NSFW-Unblur/main/assets/icon.png">
+            <img width="100px" src="https://raw.githubusercontent.com/zenstorage/Reddit-NSFW-Unblur/main/assets/icon.png" alt="logo" />
         </a>
         <h1 align="center">Reddit NSFW Unblur</h1>
-        <img width="50%" src="https://raw.githubusercontent.com/zenstorage/Reddit-NSFW-Unblur/main/assets/before-addon.png"><img width="50%" src="https://raw.githubusercontent.com/zenstorage/Reddit-NSFW-Unblur/main/assets/after-addon.png">
+        <img width="50%" src="https://raw.githubusercontent.com/zenstorage/Reddit-NSFW-Unblur/main/assets/before-addon.png" alt="before"><img width="50%" src="https://raw.githubusercontent.com/zenstorage/Reddit-NSFW-Unblur/main/assets/after-addon.png" alt="after">
         <br>
         <a href="https://addons.mozilla.org/pt-BR/firefox/addon/reddit-nsfw-spoiler-unblur/"><img src="https://img.shields.io/badge/Firefox_Addon-AMO-blue" alt="Firefox Addon"></a>
         <a href="https://greasyfork.org/scripts/485608"><img src="https://img.shields.io/badge/Userscript-Greasyfork-yellow" alt="Greasyfork"></a>
@@ -21,15 +21,15 @@
 - .onion support (Tor mirror: `reddittorjg6rue252oqsxryoxengawnmo46qy4kyii5wtqnwfj4ooad.onion`)
 - Available as Firefox addon, userscript, or adblock filter
 
-# Installation
+## Installation
 
-## Browser Extension
+### Browser Extension
 
-### Firefox
+#### Firefox
 
 [Firefox Addon](https://addons.mozilla.org/pt-BR/firefox/addon/reddit-nsfw-spoiler-unblur/)
 
-### Brave / Chrome / Edge
+#### Brave / Chrome / Edge
 
 Download `reddit_nsfw_unblur.crx` from the [latest GitHub Release](https://github.com/andradeatdev/Reddit-NSFW-Unblur/releases/latest).
 
@@ -41,17 +41,17 @@ Download `reddit_nsfw_unblur.crx` from the [latest GitHub Release](https://githu
 
 > **Linux**: `.crx` is accepted via drag & drop onto `brave://extensions` / `chrome://extensions`.
 
-## Userscript
+### Userscript
 
 First install a userscript manager:
 
-### Firefox:
+#### Firefox:
 
 > [Tampermonkey](https://addons.mozilla.org/pt-BR/firefox/addon/tampermonkey/)  
 > [Violentmonkey](https://addons.mozilla.org/pt-BR/firefox/addon/violentmonkey/)  
 > [Firemonkey](https://addons.mozilla.org/pt-BR/firefox/addon/firemonkey/)
 
-### Chrome:
+#### Chrome:
 
 > [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)  
 > [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag)
@@ -108,6 +108,6 @@ And add the scriptlet to the `User Resources` section in uBlock Origin's advance
 
 </details>
 
-# License
+### License
 
 [MIT](LICENSE)
