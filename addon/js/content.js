@@ -173,6 +173,7 @@ class Unblur {
             "#configured-xpromo-blocking_xpromo_nsfw_blocking_desktop",
             "#configured-xpromo-blocking_xpromo_nsfw_blocking_desktop_cms",
             "body > [style*='backdrop-filter']",
+            "configured-xpromo-modal",
         ].join(",");
         for (const el of $$(selectors)) el.remove();
 
