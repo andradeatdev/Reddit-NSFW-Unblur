@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
     "name": "Reddit NSFW Unblur",
-    "version": "6.0.1",
+    "version": "6.0.2",
     "description": "Show NSFW images in Reddit (Shreddit, sh.reddit.com)",
     "icons": {
         "48": "icons/48.png",
