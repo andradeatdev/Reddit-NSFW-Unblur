@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name            Reddit NSFW Unblur
 // @namespace       https://greasyfork.org/users/821661
-// @version         6.0.1
+// @version         6.0.2
 // @description     Unblur nsfw in Shreddit
 // @author          hdyzen
 //
@@ -374,13 +374,7 @@ const unblur = {
     },
 
     blockers() {
-        elements.defined("configured-xpromo-modal", ({ self, call }) => {
-            const datasets = ["blocking_xpromo_nsfw_blocking", "blocking_xpromo_nsfw_blocking_desktop", "blocking_xpromo_nsfw_blocking_desktop_cms"];
-            const isNsfwModal = datasets.some(e => self.dataset.faceplateTrackingContext.includes(e));
-            if (isNsfwModal) return;
-
-            return call();
-        }, { properties: "showModal" });
+        elements.defined("configured-xpromo-modal", () => { }, { properties: "showModal" });
 
         elements.defined("xpromo-nsfw-blocking-container", ({ self }) => {
             self.shadowRoot?.append(document.createElement("slot"));
